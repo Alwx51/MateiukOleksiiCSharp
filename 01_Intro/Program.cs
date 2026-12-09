@@ -1,4 +1,5 @@
-﻿using System.Reflection.Metadata.Ecma335;
+﻿using System.Collections.Specialized;
+using System.Reflection.Metadata.Ecma335;
 using System.Text;
 
 namespace _01_Intro
@@ -37,8 +38,170 @@ namespace _01_Intro
             Console.WriteLine("You enter message: " + message);
             //Console.SetWindowSize(length + 2, 8);
         }
+        static void Task1()
+        {
+            Console.WriteLine("It's easy to win forgiveness for being wrong; \r\nbeing right is what gets you into real trouble.\r\nBjarne Stroustrup");
+        }
+        static void Task2()
+        {
+            int num1, num2, num3, num4, num5;
+                Console.WriteLine("Enter 1 number: ");
+                num1 = int.Parse(Console.ReadLine()!);
+                Console.WriteLine("Enter 2 number: ");
+                num2 = int.Parse(Console.ReadLine()!);
+                Console.WriteLine("Enter 3 number: ");
+                num3 = int.Parse(Console.ReadLine()!);
+                Console.WriteLine("Enter 4 number: ");
+                num4 = int.Parse(Console.ReadLine()!);
+                Console.WriteLine("Enter 5 number: ");
+                num5 = int.Parse(Console.ReadLine()!);
+
+                int sum,max,min,dobutok;
+                sum = num1 + num2 + num3 + num4 + num5;
+                dobutok = num1 * num2 * num3 * num4 * num5;
+            Console.WriteLine($"Sum: {sum}");
+            Console.WriteLine($"Dobutok: {dobutok}");
+            if (num1 > num2 && num1 > num3 && num1 > num4 && num1 > num5)
+            {
+                max = num1;
+                Console.WriteLine($"Num1 is max: {num1}");
+            }
+            else if(num2 > num1 && num2 > num3 && num2 > num4 && num2 > num5)
+            {
+                max = num2;
+                Console.WriteLine($"Num2 is max: {num2}");
+            }
+            else if(num3 > num1 && num3 > num2 && num3 > num4 && num3 > num5)
+            {
+                max = num3;
+                Console.WriteLine($"Num3 is max: {num3}");
+            }
+            else if(num4 > num1 && num4 > num2 && num4 > num3 && num4 > num5)
+            {
+                max = num4;
+                Console.WriteLine($"Num3 is max: {num4}");
+            }
+            else
+            {
+                max = num5;
+                Console.WriteLine($"Num3 is max: {num5}");
+            }
+            if (num1 < num2 && num1 < num3 && num1 < num4 && num1 < num5)
+            {
+                min = num1;
+                Console.WriteLine($"Num1 is min: {num1}");
+            }
+            else if(num2 < num1 && num2 < num3 && num2 < num4 && num2 < num5)
+            {
+                min = num2;
+                Console.WriteLine($"Num2 is min: {num2}");
+            }
+            else if(num3 < num1 && num3 < num2 && num3 < num4 && num3 < num5)
+            {
+                min = num3;
+                Console.WriteLine($"Num3 is min: {num3}");
+            }
+            else if(num4 < num1 && num4 < num2 && num4 < num3 && num4 < num5)
+            {
+                min = num4;
+                Console.WriteLine($"Num3 is min: {num4}");
+            }
+            else
+            {
+                min = num5;
+                Console.WriteLine($"Num3 is max: {num5}");
+            }
+                
+
+
+        }
+        static void Task3()
+        {
+            Console.WriteLine("Enter ****** number: ");
+            string num = Console.ReadLine()!;
+            string reversed = $"{num[5]}{num[4]}{num[3]}{num[2]}{num[1]}{num[0]}";
+            Console.WriteLine($"Reverse number: {reversed}");
+        }
+        static void Task4()
+        {
+            Console.WriteLine("Enter diapazon1: ");
+            int diapazon1 = int.Parse(Console.ReadLine()!);
+            Console.WriteLine("Enter diapazon2: ");
+            int diapazon2 = int.Parse(Console.ReadLine()!);
+
+            if (diapazon1 > diapazon2)
+            {
+                int a = diapazon1;
+                diapazon1 = diapazon2;
+                diapazon2 = a;
+            }
+
+
+            int current = 0;
+            int next = 1;
+
+            while (current <= diapazon2)
+            {
+
+                if (current >= diapazon1)
+                {
+                    Console.Write($"{current} ");
+                }
+
+                int sum = current + next;
+                current = next;
+                next = sum;
+            }
+        }
+        static void Task5()
+        {
+            int a = 3;
+            int b = 7;
+            for (int i = a; i <= b; i++)
+            {
+                for (int j = 0; j < i; j++)
+                {
+                    Console.Write(i+ " ");
+                }
+                Console.WriteLine();
+            }
+        }
+        static void Task6()
+        {
+            Console.WriteLine("Enter length: ");
+            int length = int.Parse(Console.ReadLine()!);
+            Console.WriteLine("Enter symbol: ");
+            char symbol = char.Parse(Console.ReadLine()!);
+            Console.WriteLine("Direction(1-horizontal, 2-vertical): ");
+            int direction = int.Parse(Console.ReadLine()!);
+            if (direction == 1)
+            {
+                for (int i = 0; i < length; i++)
+                {
+                    Console.Write(symbol);
+                }
+                Console.WriteLine();
+            }
+            else if(direction == 2)
+            {
+                for (int i = 0; i < length; i++)
+                {
+                    Console.WriteLine(symbol);
+                }
+                Console.WriteLine();
+            }
+        }
         static void Main(string[] args)
         {
+            //Task1();
+            //Task2();
+            //Task3();
+            //Task4();
+            //Task5();
+            Task6();
+
+
+
             //Literals();
             ConsoleMethods();
             Console.WriteLine("Hello, World!");
