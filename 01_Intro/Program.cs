@@ -191,6 +191,22 @@ namespace _01_Intro
                 Console.WriteLine();
             }
         }
+        static void FormatStrings()
+        {
+            Console.OutputEncoding = Encoding.UTF8;
+            Console.WriteLine("Hello world \nПривіт світ");
+            Console.WriteLine(@"Hello world
+                                    Привіт світ
+                                        Привіт світ
+                                            Привіт світ
+                                                Привіт світ");
+            Console.WriteLine(@"D:\\Study\Ptoject1\start.exe");
+            string name = "Bob";
+            int day = 19;
+            bool isValid = true;
+            Console.WriteLine(name+" "+day+10+" "+isValid);
+            Console.WriteLine($"Hello {name}.\nI have birthday {day} day of month.");
+        }
         static void Main(string[] args)
         {
             //Task1();
@@ -199,7 +215,7 @@ namespace _01_Intro
             //Task4();
             //Task5();
             Task6();
-
+            FormatStrings();
 
 
             //Literals();
