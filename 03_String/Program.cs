@@ -150,26 +150,102 @@ foreach (char letter in s1)
 
 
 //1
-string l = "Hello world";
-int index;
-string line2;
-Console.WriteLine(l);
-Console.Write("Enter index: ");
-index = int.Parse(Console.ReadLine()!);
-Console.Write("Enter string: ");
-line2 = Console.ReadLine()!;
-string l2 = l.Insert(index, line2);
-Console.WriteLine(l2);
+//string l = "Hello world";
+//int index;
+//string line2;
+//Console.WriteLine(l);
+//Console.Write("Enter index: ");
+//index = int.Parse(Console.ReadLine()!);
+//Console.Write("Enter string: ");
+//line2 = Console.ReadLine()!;
+//string l2 = l.Insert(index, line2);
+//Console.WriteLine(l2);
 //2
-string lin2;
-Console.Write("Enter palindrom: ");
-lin2 = Console.ReadLine()!;
-string reverse = "";
-for (int i = lin2.Length-1; i >= 0; i--)
+//string lin2;
+//Console.Write("Enter palindrom: ");
+//lin2 = Console.ReadLine()!;
+//string reverse = "";
+//for (int i = lin2.Length-1; i >= 0; i--)
+//{
+//    reverse += lin2[i];
+//}
+//if(reverse == lin2)
+//    Console.WriteLine("Palindrom");
+//else
+//    Console.WriteLine("Not palindrom");
+//3
+string lin3 = "fwinwrheedKJHGLEKJUHOjzoJioFJwop";
+int lower = 0;
+double lower_procent = 0;
+double upper_procent = 0;
+int upper = 0;
+int length = lin3.Length;
+Console.WriteLine(lin3);
+foreach (char letter in lin3)
 {
-    reverse += lin2[i];
+    if (Char.IsLower(letter))
+        lower++;
+    else if (Char.IsUpper(letter))
+        upper++;
 }
-if(reverse == lin2)
-    Console.WriteLine("Palindrom");
-else
-    Console.WriteLine("Not palindrom");
+lower_procent = (100.0 * lower) / length;
+upper_procent = 100.0 - lower_procent;
+Console.WriteLine($"length {length}");
+Console.WriteLine($"Lower {lower}");
+Console.WriteLine($"Upper {upper}");
+Console.WriteLine($"Lower procent {lower_procent:f2}");
+Console.WriteLine($"Upper procent {upper_procent:f2}");
+//4
+string[] lines = { "Hello", "my", "dear", "friend", "teach" };
+for (int i = 0; i < lines.Length; i++)
+{
+    if (lines[i].Length == 5)
+    {
+        lines[i] = lines[i].Substring(0, lines[i].Length - 3) + "$$$";
+    }
+    Console.Write(lines[i]+" ");
+
+}
+Console.WriteLine();
+//5
+string[] gamingWords = { "Steam", "play", "level", "mouse", "screen", "win", "update" };
+string message1 = string.Join(" ", gamingWords);
+Console.WriteLine(message1);
+int index1;
+Console.Write("Enter index: ");
+index1 = int.Parse(Console.ReadLine()!);
+for (int i = 0; i < gamingWords.Length; i++)
+{
+    if (i == index1)
+    {
+        gamingWords[i] = gamingWords[i].Substring(0, 1);
+        Console.WriteLine(gamingWords[i]);
+    }
+}
+//6
+string lin4 = "   Hello   world    from   CSharp   programming   ";
+lin4 = lin4.Trim(' ');
+Console.WriteLine(lin4);
+string[] splited = lin4.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+string message2 = string.Join("*", splited);
+Console.WriteLine(message2);
+//7
+StringBuilder builder = new StringBuilder();
+while (true)
+{
+    string word = Console.ReadLine()!;
+    if (string.IsNullOrWhiteSpace(word))
+        continue;
+    if (builder.Length > 0)
+    {
+        builder.Append(", ");
+    }
+    builder.Append(word);
+    if (word.EndsWith("."))
+    {
+        break; 
+    }
+}
+string result3 = builder.ToString();
+Console.WriteLine("\nResult:");
+Console.WriteLine(result3);
