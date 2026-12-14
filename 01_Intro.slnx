@@ -2,4 +2,6 @@
   <Project Path="01_Intro/01_Intro.csproj" />
   <Project Path="02_Arrays/02_Arrays.csproj" Id="49509c53-c0e6-4a71-a0a4-cd604ec29a59" />
   <Project Path="02_practice/02_practice.csproj" Id="5517c668-0e6d-4205-b63c-98c681ccc20c" />
+  <Project Path="03_02 String builder/03_02 String builder.csproj" Id="cb2007b9-9455-4cae-aa89-58d66a87a90f" />
+  <Project Path="03_String/03_String.csproj" Id="749187ee-a5d5-4890-99bc-be95dd2f26aa" />
 </Solution>
