@@ -231,21 +231,31 @@ string message2 = string.Join("*", splited);
 Console.WriteLine(message2);
 //7
 StringBuilder builder = new StringBuilder();
+string mess;
 while (true)
 {
-    string word = Console.ReadLine()!;
-    if (string.IsNullOrWhiteSpace(word))
-        continue;
-    if (builder.Length > 0)
+    Console.WriteLine("Enter any text: ");
+    mess = Console.ReadLine()!;
+    //if(mess.Contains("."))
+    //{
+    //    builder.Append(mess);
+    //    Console.WriteLine(builder);
+    //    break;
+    //}
+    //else
+    //{
+    //    builder.Append(mess);
+    //}
+    if (mess.EndsWith("."))
     {
-        builder.Append(", ");
+        builder.Append(mess);
+        Console.WriteLine(builder);
+        break;
     }
-    builder.Append(word);
-    if (word.EndsWith("."))
+    else
     {
-        break; 
+        builder.Append(mess);
     }
+
 }
-string result3 = builder.ToString();
-Console.WriteLine("\nResult:");
-Console.WriteLine(result3);
+
