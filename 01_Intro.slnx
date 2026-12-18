@@ -6,4 +6,6 @@
   <Project Path="03_String/03_String.csproj" Id="749187ee-a5d5-4890-99bc-be95dd2f26aa" />
   <Project Path="04_IntroToOOP/04_IntroToOOP.csproj" Id="7e1d3f94-df07-4a0b-ac52-b6c6e2fc1b31" />
   <Project Path="04_practice/04_practice.csproj" Id="6e4de5c7-dabe-4236-aafd-e7b64fb1808a" />
+  <Project Path="05_StructClassRefOut/05_StructClassRefOut.csproj" Id="98087344-6756-4104-a402-a6b96bef188a" />
+  <Project Path="15_practice/15_practice.csproj" Id="8e52f927-9fb3-4bfc-8e37-3c696cc92c08" />
 </Solution>

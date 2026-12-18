@@ -163,7 +163,7 @@ foreach (char letter in s1)
 //2
 //string lin2;
 //Console.Write("Enter palindrom: ");
-//lin2 = Console.ReadLine()!;
+//lin2 = Console.ReadLine()9!;
 //string reverse = "";
 //for (int i = lin2.Length-1; i >= 0; i--)
 //{
